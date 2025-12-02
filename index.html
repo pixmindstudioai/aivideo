@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Optimization based on Guidelines -->
+    <title>PixMind Academy | קורס יצירת וידאו ב-AI - אריאל איזנשטט</title>
+    <meta name="description" content="הצטרפו למהפכה של עולם הווידאו. למדו איך ליצור סרטונים ויראליים עם בינה מלאכותית, לחסוך אלפי שקלים על עורכים ולהפוך למותג מוביל.">
+    
+    <!-- Tailwind CSS (Script Version for Standalone use without Build Step) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Heebo', 'sans-serif'],
+                        heading: ['Rubik', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            purple: '#a855f7',
+                            cyan: '#22d3ee',
+                            dark: '#020617', // Slate 950
+                            card: 'rgba(30, 41, 59, 0.7)',
+                        }
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 15px rgba(168, 85, 247, 0.5)' },
+                            '50%': { boxShadow: '0 0 30px rgba(34, 211, 238, 0.8)' },
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles for Polish */
+        body {
+            background-color: #020617;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+        
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #22d3ee 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+
+        /* Mobile Sticky Button Padding */
+        @media (max-width: 768px) {
+            body { padding-bottom: 80px; }
+        }
+    </style>
+</head>
+<body class="antialiased font-sans">
+
+    <!-- Top Sticky Bar: Urgency -->
+    <div class="fixed top-0 w-full z-50 bg-gradient-to-r from-purple-900 via-indigo-900 to-purple-900 text-white text-center py-2 text-sm md:text-base font-bold shadow-lg border-b border-white/10">
+        <span class="animate-pulse">🔥 רק עוד 7 מקומות במחיר השקה!</span> הספירה לאחור החלה...
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative pt-24 pb-20 overflow-hidden">
+        <!-- Background Ambient Effects -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-cyan-600/10 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="container mx-auto px-4 text-center max-w-5xl">
+            <!-- Badge -->
+            <div class="inline-block mb-6 px-4 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400 font-semibold text-sm tracking-wide">
+                🚀 תוכנית ההכשרה המקיפה בישראל ליוצרי AI
+            </div>
+
+            <!-- Headline -->
+            <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6">
+                להפוך ליוצר וידאו <span class="gradient-text">מטורף עם AI</span><br>
+                תוך פחות מ-30 יום
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-lg md:text-2xl text-slate-300 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                תפסיקו לשרוף אלפי שקלים על עורכים. גלו את הכלים שמאפשרים לכם לייצר תוכן הוליוודי מהמחשב בבית – <strong class="text-white">בלי ידע טכני ובלי ניסיון קודם.</strong>
+            </p>
+
+            <!-- Hero Video/Image Placeholder -->
+            <div class="relative w-full max-w-4xl mx-auto aspect-video bg-slate-900 rounded-2xl border border-white/10 shadow-[0_0_50px_rgba(168,85,247,0.25)] overflow-hidden group mb-12">
+                <!-- Overlay Play Button -->
+                <div class="absolute inset-0 flex items-center justify-center z-10 bg-black/40 group-hover:bg-black/20 transition-all duration-300 cursor-pointer">
+                    <div class="w-20 h-20 bg-white/10 backdrop-blur-sm rounded-full flex items-center justify-center border border-white/30 shadow-lg group-hover:scale-110 transition-transform">
+                        <i class="fas fa-play text-3xl text-white ml-2"></i>
+                    </div>
+                </div>
+                <img src="https://i.ibb.co/8g02nJch/IMG-2478.jpg" alt="PixMind AI Course" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition duration-700 group-hover:scale-105">
+            </div>
+
+            <!-- CTA Button (Desktop) -->
+            <div class="hidden md:block">
+                <a href="#offer" class="inline-flex items-center gap-3 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white text-2xl font-bold py-5 px-12 rounded-full shadow-lg shadow-purple-500/30 transition-all hover:scale-105 animate-pulse-glow">
+                    כן! אני רוצה גישה מיידית להכשרה
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <p class="mt-4 text-slate-500 text-sm">🔒 תשלום מאובטח | גישה לכל החיים | 100% אחריות</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pain/Problem Section: "The Divide" -->
+    <section class="py-16 bg-slate-900/50 border-y border-white/5">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">העולם מתחלק לשניים...</h2>
+                <p class="text-slate-400">אנחנו נמצאים בנקודת זמן היסטורית. איפה אתם בוחרים להיות?</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- The Old Way -->
+                <div class="bg-red-900/10 border border-red-500/20 p-8 rounded-2xl relative opacity-70 hover:opacity-100 transition">
+                    <div class="absolute -top-5 right-1/2 translate-x-1/2 bg-red-500/20 text-red-400 border border-red-500/40 px-4 py-1 rounded-full text-sm font-bold">הדרך הישנה</div>
+                    <ul class="space-y-4 text-slate-300 mt-4">
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-500 mt-1"></i> שעות של עריכה סיזיפית</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-500 mt-1"></i> תשלום של אלפים לפרילנסרים</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-500 mt-1"></i> תסכול מתוכנות מורכבות (Premiere/After)</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-times-circle text-red-500 mt-1"></i> להישאר מאחור בזמן שהמתחרים טסים</li>
+                    </ul>
+                </div>
+
+                <!-- The New Way (PixMind) -->
+                <div class="bg-cyan-900/10 border border-cyan-500/30 p-8 rounded-2xl relative shadow-[0_0_30px_rgba(34,211,238,0.1)]">
+                    <div class="absolute -top-5 right-1/2 translate-x-1/2 bg-cyan-500 text-black px-4 py-1 rounded-full text-sm font-bold shadow-lg">הדרך החדשה (AI)</div>
+                    <ul class="space-y-4 text-white mt-4 font-medium">
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-cyan-400 mt-1"></i> יצירת סרטון מלא מדמיון בלבד בדקות</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-cyan-400 mt-1"></i> אפס תלות באנשי מקצוע חיצוניים</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-cyan-400 mt-1"></i> שליטה בכלים כמו Sora, Runway, Midjourney</li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-cyan-400 mt-1"></i> להוביל את השוק ולהיות "ויראלי"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Solution (Curriculum) -->
+    <section class="py-20" id="curriculum">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-heading font-black text-white mb-6">מה תקבלו בפנים?</h2>
+                <p class="text-xl text-brand-purple">ארזנו עבורכם את הידע המקיף ביותר בישראל</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Module 1 -->
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300 border-t-4 border-cyan-400">
+                    <div class="w-14 h-14 bg-cyan-500/20 rounded-lg flex items-center justify-center mb-6 text-cyan-400 text-2xl">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">מודול 1: שליטה ב-AI</h3>
+                    <p class="text-slate-400 mb-4 text-sm">הפכו למאסטרים בכלים הכי חמים. לא עוד "לשחק" עם AI, אלא ליצור איתו.</p>
+                    <ul class="text-slate-300 text-sm space-y-2">
+                        <li><i class="fas fa-check text-cyan-500 ml-2"></i> יצירת וידאו מטקסט (Text-to-Video)</li>
+                        <li><i class="fas fa-check text-cyan-500 ml-2"></i> הנפשת תמונות סטטיות</li>
+                        <li><i class="fas fa-check text-cyan-500 ml-2"></i> דיבוב וסינכרון שפתיים אוטומטי</li>
+                    </ul>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300 border-t-4 border-purple-500 transform scale-105 shadow-2xl relative z-10">
+                    <div class="absolute top-0 right-0 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">הכי חשוב</div>
+                    <div class="w-14 h-14 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6 text-purple-400 text-2xl">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">מודול 2: קריאייטיב וסטוריטלינג</h3>
+                    <p class="text-slate-400 mb-4 text-sm">הטכנולוגיה היא רק הכלי. הסיפור הוא המלך. נלמד איך לרתק צופים למסך.</p>
+                    <ul class="text-slate-300 text-sm space-y-2">
+                        <li><i class="fas fa-check text-purple-500 ml-2"></i> פיצוח תסריטים ויראליים</li>
+                        <li><i class="fas fa-check text-purple-500 ml-2"></i> בימוי וקומפוזיציה דיגיטלית</li>
+                        <li><i class="fas fa-check text-purple-500 ml-2"></i> חשיבה מחוץ לקופסה</li>
+                    </ul>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-2 transition duration-300 border-t-4 border-pink-500">
+                    <div class="w-14 h-14 bg-pink-500/20 rounded-lg flex items-center justify-center mb-6 text-pink-400 text-2xl">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">מודול 3: מוניטיזציה וכסף</h3>
+                    <p class="text-slate-400 mb-4 text-sm">איך לוקחים את הכישרון הזה והופכים אותו למכונת מזומנים.</p>
+                    <ul class="text-slate-300 text-sm space-y-2">
+                        <li><i class="fas fa-check text-pink-500 ml-2"></i> בניית מותג אישי חזק</li>
+                        <li><i class="fas fa-check text-pink-500 ml-2"></i> שיווק לרשתות חברתיות (Shorts/Reels)</li>
+                        <li><i class="fas fa-check text-pink-500 ml-2"></i> השגת לקוחות משלמים</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-16 bg-gradient-to-b from-slate-900 to-black border-t border-white/5">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">הבוגרים שלנו כבר חיים את החלום...</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-white/5">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm mb-4">"אריאל הוא גאון. הקורס הזה חסך לי עבודה של חודשים. היום אני מייצר סרטונים ללקוחות ב-10 דקות וגובה על זה כסף טוב."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-600 rounded-full overflow-hidden">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="user">
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">דניאל כהן</div>
+                            <div class="text-slate-500 text-xs">יוצר תוכן עצמאי</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-white/5">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm mb-4">"חשבתי שזה יהיה מסובך טכנית, אבל ההסברים פשוטים ומדויקים. הסרטון הראשון שלי הגיע ל-50 אלף צפיות בטיקטוק!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-600 rounded-full overflow-hidden">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="user">
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">שרון לוי</div>
+                            <div class="text-slate-500 text-xs">בעלת עסק</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-white/5">
+                    <div class="flex text-yellow-400 mb-3 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm mb-4">"הקהילה שווה הכל. כל שאלה שיש לי נענית תוך דקות. זה לא עוד קורס שזורקים אותך למים, יש פה ליווי אמיתי."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-600 rounded-full overflow-hidden">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Jack" alt="user">
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">עומר פרידמן</div>
+                            <div class="text-slate-500 text-xs">סטודנט</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Offer / Pricing (Scarcity Focus) -->
+    <section id="offer" class="py-20 relative">
+        <!-- Glow Effect -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-purple-600/10 rounded-full blur-[100px] -z-10"></div>
+
+        <div class="container mx-auto px-4 max-w-3xl">
+            <div class="glass-card rounded-3xl p-8 md:p-12 border-2 border-purple-500/30 shadow-[0_0_60px_rgba(168,85,247,0.15)] text-center relative overflow-hidden">
+                <!-- Ribbon -->
+                <div class="absolute top-0 right-0 bg-yellow-400 text-black font-black text-xs px-10 py-2 rotate-45 translate-x-10 translate-y-6 shadow-md">
+                    הנחה לזמן מוגבל
+                </div>
+
+                <h2 class="text-3xl md:text-5xl font-black text-white mb-4">הצטרפו ל-PixMind Academy</h2>
+                <p class="text-lg text-slate-300 mb-8">קבלו את הכלים, הליווי והידע לכל החיים.</p>
+
+                <!-- Stack (Bonuses) -->
+                <div class="bg-slate-900/50 rounded-xl p-6 mb-8 text-right max-w-lg mx-auto space-y-3">
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span class="text-slate-300"><i class="fas fa-check text-green-400 ml-2"></i> 3 קורסים מלאים (מקיף)</span>
+                        <span class="text-slate-500 line-through text-sm">₪2,500</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span class="text-slate-300"><i class="fas fa-check text-green-400 ml-2"></i> ליווי אישי (וואטסאפ/זום)</span>
+                        <span class="text-slate-500 line-through text-sm">₪1,500</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span class="text-slate-300"><i class="fas fa-check text-green-400 ml-2"></i> קהילת יוצרים סגורה</span>
+                        <span class="text-slate-500 line-through text-sm">לא יסולא בפז</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-white/10 pb-2">
+                        <span class="text-slate-300"><i class="fas fa-check text-green-400 ml-2"></i> תוכנית אסטרטגית עסקית</span>
+                        <span class="text-slate-500 line-through text-sm">₪1,200</span>
+                    </div>
+                    <div class="flex justify-between items-center pt-2 font-bold text-white">
+                        <span>שווי החבילה הכולל:</span>
+                        <span>₪5,200+</span>
+                    </div>
+                </div>
+
+                <!-- Price Anchor -->
+                <div class="mb-2">
+                    <span class="text-slate-500 text-xl line-through">במקום ₪4,800</span>
+                </div>
+                <div class="text-6xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400 mb-2">
+                    ₪1,000
+                </div>
+                <div class="text-sm text-slate-400 mb-8">תשלום חד פעמי • כולל מע"מ</div>
+
+                <!-- Countdown Timer -->
+                <div class="inline-block bg-black/40 border border-red-500/30 rounded-lg px-6 py-3 mb-8">
+                    <p class="text-red-400 text-xs font-bold mb-1 tracking-widest uppercase">ההצעה פגה בעוד:</p>
+                    <div class="flex gap-2 text-2xl font-mono text-white" id="countdown">
+                        <span id="hours">24</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+                    </div>
+                </div>
+
+                <!-- Big CTA -->
+                <a href="https://pay.grow.link/3bc632889d2b8426a462dead96c048e7-MjYzOTg0Ng" target="_blank" class="block w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white text-2xl font-bold py-5 px-6 rounded-xl shadow-lg transform transition hover:scale-[1.02] animate-pulse-glow">
+                    אני רוצה לתפוס את המקום שלי! 🚀
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="py-16 bg-slate-900">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <h2 class="text-3xl font-bold text-center text-white mb-8">שאלות נפוצות</h2>
+            <div class="space-y-4">
+                <details class="group bg-white/5 border border-white/10 rounded-lg overflow-hidden transition-all duration-300 open:bg-white/10">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer list-none text-white font-medium">
+                        <span>האם צריך מחשב חזק במיוחד?</span>
+                        <span class="transition-transform group-open:rotate-180 text-purple-400"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="p-4 pt-0 text-slate-400 text-sm leading-relaxed">
+                        ממש לא. רוב הכלים עובדים בענן (Cloud Based), מה שאומר שגם מחשב פשוט ואפילו טאבלט יספיקו כדי לייצר תוצרים מדהימים.
+                    </div>
+                </details>
+                <details class="group bg-white/5 border border-white/10 rounded-lg overflow-hidden transition-all duration-300 open:bg-white/10">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer list-none text-white font-medium">
+                        <span>האם הקורס מתאים למתחילים?</span>
+                        <span class="transition-transform group-open:rotate-180 text-purple-400"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="p-4 pt-0 text-slate-400 text-sm leading-relaxed">
+                        בהחלט. התוכנית נבנתה מאפס (Step-by-Step). אנחנו נלמד אתכם החל מאיך לפתוח חשבון ועד ליצירת סרטים מורכבים.
+                    </div>
+                </details>
+                <details class="group bg-white/5 border border-white/10 rounded-lg overflow-hidden transition-all duration-300 open:bg-white/10">
+                    <summary class="flex justify-between items-center p-4 cursor-pointer list-none text-white font-medium">
+                        <span>איך עובד הליווי?</span>
+                        <span class="transition-transform group-open:rotate-180 text-purple-400"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="p-4 pt-0 text-slate-400 text-sm leading-relaxed">
+                        יש לנו קהילה סגורה בוואטסאפ לבוגרים שבה אנחנו עונים על הכל. בנוסף, יש אפשרות לתיאום שיחות זום קצרות אם נתקעתם טכנית.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 border-t border-slate-800 text-center text-slate-600 text-sm">
+        <div class="container mx-auto px-4">
+            <p class="mb-2">© 2025 PixMind Academy | אריאל איזנשטט</p>
+            <div class="flex justify-center gap-4">
+                <a href="#" class="hover:text-purple-400">תקנון</a>
+                <a href="#" class="hover:text-purple-400">פרטיות</a>
+                <a href="#" class="hover:text-purple-400">צור קשר</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA Bottom -->
+    <div class="fixed bottom-0 left-0 w-full bg-slate-900/90 backdrop-blur-md border-t border-purple-500 p-4 z-50 md:hidden shadow-[0_-10px_30px_rgba(0,0,0,0.5)]">
+        <a href="https://pay.grow.link/3bc632889d2b8426a462dead96c048e7-MjYzOTg0Ng" class="block w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white text-center py-3 rounded-lg font-bold text-lg animate-pulse-glow">
+            אני רוצה להצטרף עכשיו! <i class="fas fa-arrow-left mr-1"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Countdown Timer Logic
+        (function() {
+            // Set countdown to 24 hours from now (resetting daily for evergreen feel)
+            const now = new Date();
+            const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+            const countDownDate = tomorrow.getTime();
+
+            const x = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                const elHours = document.getElementById("hours");
+                const elMinutes = document.getElementById("minutes");
+                const elSeconds = document.getElementById("seconds");
+
+                if (elHours) elHours.innerText = hours < 10 ? "0" + hours : hours;
+                if (elMinutes) elMinutes.innerText = minutes < 10 ? "0" + minutes : minutes;
+                if (elSeconds) elSeconds.innerText = seconds < 10 ? "0" + seconds : seconds;
+
+                if (distance < 0) {
+                    clearInterval(x);
+                    document.getElementById("countdown").innerHTML = "EXPIRED";
+                }
+            }, 1000);
+        })();
+    </script>
+</body>
+</html>
